@@ -470,13 +470,13 @@ p, h1, h2, h3, h4 { overflow-wrap: break-word; }
   color: var(--color-fg-strong);
   transition: color var(--duration-150) var(--ease-standard);
 }
-.partner__logo { display: block; width: auto; height: 2.5rem; max-width: 78%; object-fit: contain; object-position: left bottom; }
-.partner__logo--mono { filter: brightness(0); }
-.partner-list svg { flex: none; width: 0.75rem; height: 0.75rem; transition: transform var(--duration-200) var(--ease-out); }
+.partner__logo { display: block; width: auto; height: 2.5rem; max-width: 78%; color: var(--color-fg-strong); transition: color var(--duration-150) var(--ease-standard); }
+.partner__arrow { flex: none; width: 0.75rem; height: 0.75rem; transition: transform var(--duration-200) var(--ease-out); }
 
 @media (hover: hover) and (pointer: fine) {
   .partner-list a:hover { color: var(--color-accent-text); }
-  .partner-list a:hover svg { transform: translate(2px, -2px); }
+  .partner-list a:hover .partner__logo:not(.partner__logo--brand) { color: var(--color-accent-text); }
+  .partner-list a:hover .partner__arrow { transform: translate(2px, -2px); }
 }
 
 .site-footer { border-top: var(--border-1) solid var(--color-border-subtle); padding-block: var(--space-8); font-size: 0.75rem; color: var(--color-fg-muted); }
@@ -610,10 +610,10 @@ p, h1, h2, h3, h4 { overflow-wrap: break-word; }
 .step .heading-sm { color: var(--color-accent-text); }
 
 .partner-list { border-top-color: var(--color-accent-bg); }
-.partner-list svg { color: var(--color-accent-text); }
+.partner__arrow { color: var(--color-accent-text); }
 .partner-list a { position: relative; justify-content: center; align-items: center; }
-.partner-list svg { position: absolute; right: var(--space-4); bottom: var(--space-4); }
-.partner__logo { max-width: 70%; object-position: center; }
+.partner__arrow { position: absolute; right: var(--space-4); bottom: var(--space-4); }
+.partner__logo { max-width: 70%; }
 
 .legal__head { border-bottom-color: var(--color-accent-bg); }
 .legal__section .heading-sm { color: var(--color-accent-text); }
